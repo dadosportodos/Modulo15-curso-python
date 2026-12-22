@@ -1,0 +1,1 @@
+from .sorteio import sortear_brindes
